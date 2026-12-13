@@ -233,6 +233,7 @@ Problems are grouped by topic, such as:
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/darshanhase/LeetCode-central/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/darshanhase/LeetCode-central/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/darshanhase/LeetCode-central/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
+| [1844-replace-all-digits-with-characters](https://github.com/darshanhase/LeetCode-central/tree/master/1844-replace-all-digits-with-characters) |
 | [1894-merge-strings-alternately](https://github.com/darshanhase/LeetCode-central/tree/master/1894-merge-strings-alternately) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/darshanhase/LeetCode-central/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3121-count-the-number-of-special-characters-ii) |
