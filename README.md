@@ -173,6 +173,7 @@ Problems are grouped by topic, such as:
 | [3689-maximum-total-subarray-value-i](https://github.com/darshanhase/LeetCode-central/tree/master/3689-maximum-total-subarray-value-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/darshanhase/LeetCode-central/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/darshanhase/LeetCode-central/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -278,6 +279,7 @@ Problems are grouped by topic, such as:
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/darshanhase/LeetCode-central/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/darshanhase/LeetCode-central/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/darshanhase/LeetCode-central/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -352,6 +354,7 @@ Problems are grouped by topic, such as:
 | [2553-separate-the-digits-in-an-array](https://github.com/darshanhase/LeetCode-central/tree/master/2553-separate-the-digits-in-an-array) |
 | [3336-water-bottles-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3336-water-bottles-ii) |
 | [3612-process-string-with-special-operations-i](https://github.com/darshanhase/LeetCode-central/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/darshanhase/LeetCode-central/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -387,6 +390,7 @@ Problems are grouped by topic, such as:
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/darshanhase/LeetCode-central/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/darshanhase/LeetCode-central/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3842-toggle-light-bulbs](https://github.com/darshanhase/LeetCode-central/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
