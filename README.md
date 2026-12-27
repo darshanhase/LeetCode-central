@@ -87,6 +87,7 @@ Problems are grouped by topic, such as:
 | [3658-gcd-of-odd-and-even-sums](https://github.com/darshanhase/LeetCode-central/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/darshanhase/LeetCode-central/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -242,6 +243,7 @@ Problems are grouped by topic, such as:
 | [3501-maximize-active-section-with-trade-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/darshanhase/LeetCode-central/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3612-process-string-with-special-operations-i](https://github.com/darshanhase/LeetCode-central/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/darshanhase/LeetCode-central/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -355,6 +357,7 @@ Problems are grouped by topic, such as:
 | [3336-water-bottles-ii](https://github.com/darshanhase/LeetCode-central/tree/master/3336-water-bottles-ii) |
 | [3612-process-string-with-special-operations-i](https://github.com/darshanhase/LeetCode-central/tree/master/3612-process-string-with-special-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/darshanhase/LeetCode-central/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/darshanhase/LeetCode-central/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
